@@ -1,0 +1,126 @@
+# =============================================
+# Social Media Simulation - Git Ignore Rules
+# =============================================
+
+# --- Java Compiled Files ---
+*.class
+
+# --- Build Output ---
+bin/
+build/
+out/
+target/
+*.jar
+*.war
+*.ear
+
+# --- IDE & Editor Files ---
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code (keep launch.json for debugging)
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+
+# --- OS Generated Files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# --- JavaFX / Module Files ---
+*.mod
+module-info.class
+
+# --- Dependency JARs (local libs) ---
+lib/*.jar
+!lib/README.md
+
+# --- Maven / Gradle ---
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# --- Test & Coverage Reports ---
+*.html
+coverage/
+*.jacoco
+*.ec
+test-results/
+surefire-reports/
+
+# --- Log Files ---
+*.log
+logs/
+*.out
+
+# --- Data Files (generated at runtime) ---
+*.txt
+!README.md
+!*.md
+!LICENSE*
+!CONTRIBUTING*
+!CHANGELOG*
+!*.txt.example
+!*.txt.template
+
+# --- Temporary Files ---
+*.tmp
+*.temp
+*.swp
+*.bak
+*~
+
+# --- Project Specific ---
+# Runtime data files (these are generated)
+users.txt
+posts.txt
+messages.txt
+notifications.txt
+comments.txt
+activity.log
+
+# --- Package / Distribution ---
+dist/
+package/
+*.zip
+*.tar.gz
+*.msi
+*.exe
+*.dmg
+
+# --- Debug / Profile ---
+*.hprof
+*.prof
+hs_err_pid*

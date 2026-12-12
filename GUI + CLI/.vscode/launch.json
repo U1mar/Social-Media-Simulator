@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "Main",
+      "projectName": "Final Social Media Project_54761c80"
+    },
+    {
+      "type": "java",
+      "name": "Run JavaFX App",
+      "request": "launch",
+      "mainClass": "AppMain",
+      "vmArgs": "--module-path \"C:\\javafx-sdk-21.0.11\\lib\" --add-modules javafx.controls,javafx.fxml"
+    }
+  ]
+}
