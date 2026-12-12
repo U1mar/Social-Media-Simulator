@@ -354,15 +354,6 @@ copies of the Software...
 
 ---
 
-## 👨‍💻 Author
-
-**Umar** — BS Computer Science Student
-
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
-- Email: your.email@university.edu
-
----
 
 ## 🙏 Acknowledgments
 
